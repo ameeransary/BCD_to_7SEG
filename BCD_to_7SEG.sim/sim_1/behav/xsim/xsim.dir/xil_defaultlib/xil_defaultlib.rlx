@@ -1,0 +1,7 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+D:/Vivado/BCD_to_7SEG/BCD_to_7SEG.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
+D:/Vivado/BCD_to_7SEG/BCD_to_7SEG.srcs/sim_1/new/TB.v,1761289825,verilog,,,,bcd_to_7seg_tb,,,,,,,,
+D:/Vivado/BCD_to_7SEG/BCD_to_7SEG.srcs/sources_1/new/BCDto7.v,1761245132,verilog,,D:/Vivado/BCD_to_7SEG/BCD_to_7SEG.srcs/sim_1/new/TB.v,,bcd_to_7seg,,,,,,,,
